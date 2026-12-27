@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Music CyberClip</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cyberclip">
+
+        <svg class="rotating-text" viewBox="0 0 300 300">
+
+            <defs>
+                <path id="circlePath"
+                    d="M 150,150
+                       m -125,0
+                       a 125,125 0 1,1 250,0
+                       a 125,125 0 1,1 -250,0"/>
+            </defs>
+
+            <text>
+                <textPath id="song-name"
+                    href="#circlePath"
+                    textLength="770"
+                    lengthAdjust="spacing">
+                    ✦ WAITING FOR APPLE MUSIC ✦
+                </textPath>
+            </text>
+
+        </svg>
+
+        <div class="album">
+            <img id="album-cover" alt="Album cover">
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
